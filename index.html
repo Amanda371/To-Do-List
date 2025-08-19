@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="header">
+        <h1>To-Do List</h1>
+      </header>
+
+      
+      <section class="card">
+        <h2 class="section-title">Add a Task</h2>
+        <form class="task-form" action="#" method="post">
+          <div class="grid">
+            <label class="field">
+              <span>Task Title</span>
+              <input type="text" name="title" placeholder="" required />
+            </label>
+
+            <label class="field">
+              <span>Due Date</span>
+              <input type="date" name="due" />
+            </label>
+
+            <label class="field">
+              <span>Priority</span>
+              <select name="priority">
+                <option value="none">None</option>
+                <option value="low">Low</option>
+                <option value="medium">Medium</option>
+                <option value="high">High</option>
+              </select>
+            </label>
+
+            <label class="field field--full">
+              <span>Notes</span>
+              <textarea
+                name="notes"
+                rows="3"
+                placeholder="Optional details…"></textarea>
+            </label>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn">Add Task</button>
+            <button type="reset" class="btn btn--ghost">Reset</button>
+          </div>
+        </form>
+      </section>
+
+      
+      <section class="card">
+        <h2 class="section-title">Your Tasks</h2>
+
+       
+        <ul class="task-list">
+          <li class="task">
+            <label class="task-main">
+              <input type="checkbox" />
+              <span class="checkmark" aria-hidden="true"></span>
+              <span class="task-title">Finish math homework</span>
+            </label>
+            <div class="task-meta">
+              <span class="badge badge--high">High</span>
+              <time class="due">Due: 2025-08-20</time>
+            </div>
+          </li>
+
+          <li class="task">
+            <label class="task-main">
+              <input type="checkbox" />
+              <span class="checkmark" aria-hidden="true"></span>
+              <span class="task-title">Buy groceries</span>
+            </label>
+            <div class="task-meta">
+              <span class="badge badge--low">Low</span>
+              <time class="due">Due: 2025-08-22</time>
+            </div>
+          </li>
+
+          <li class="task">
+            <label class="task-main">
+              <input type="checkbox" />
+              <span class="checkmark" aria-hidden="true"></span>
+              <span class="task-title">Call the dentist</span>
+            </label>
+            <div class="task-meta">
+              <span class="badge">None</span>
+              <time class="due">No due date</time>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <footer class="footer">
+        <p class="muted small"></p>
+      </footer>
+    </main>
+  </body>
+</html>
